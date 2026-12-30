@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.5.0](https://github.com/getsoren/biome-config-react/compare/1.4.2...1.5.0) (2026-12-30)
+
+
+### ✨ Features
+
+* forbid toSorted, toReversed and toSpliced ([a0578de](https://github.com/getsoren/biome-config-react/commit/a0578dea9d0f82db52e51c0431c7354e4be2c784))
+
 ## [1.4.2](https://github.com/getsoren/biome-config-react/compare/v1.4.0...v1.4.2) (2026-06-16)
 
 
