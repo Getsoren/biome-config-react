@@ -25,6 +25,14 @@ Create or update a biome.json (or biome.jsonc) file at the root of your project:
 }
 ```
 
+## 🚫 Browser support
+
+The config ships a Biome plugin, `no-recent-array-copy-methods.grit`, which reports `toSorted`, `toReversed` and
+`toSpliced` as errors: browsers older than Chromium 110 do not have them. Copy the array instead: `[...items].sort()`.
+
+Biome resolves a plugin's path from the project it runs in, so the package must be installed in the `node_modules` at
+the root of that project.
+
 ## 🧭 Commands
 
 Check for linting and formatting issues:

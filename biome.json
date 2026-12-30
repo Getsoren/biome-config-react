@@ -175,5 +175,6 @@
         "enabled": false
       }
     }
-  ]
+  ],
+  "plugins": ["./node_modules/@getsoren/biome-config-react/no-recent-array-copy-methods.grit"]
 }

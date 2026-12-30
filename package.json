@@ -5,6 +5,7 @@
   "main": "biome.json",
   "files": [
     "biome.json",
+    "no-recent-array-copy-methods.grit",
     "README.md"
   ],
   "scripts": {

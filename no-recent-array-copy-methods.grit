@@ -1,0 +1,11 @@
+language js
+
+// These methods need Chromium 110: older browsers still in use (Samsung Internet 19 is Chromium 102) throw on them
+`$method` where {
+  $method <: or { `toSorted`, `toReversed`, `toSpliced` },
+  register_diagnostic(
+    span = $method,
+    message = "toSorted, toReversed and toSpliced are missing from browsers older than Chromium 110. Copy the array, then use sort, reverse or splice: [...items].sort().",
+    severity = "error"
+  )
+}
